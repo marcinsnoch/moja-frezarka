@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<masters>
+    <master idx="0" appTimePeriod="1000000" refClockSyncCycles="1">
+        <slave idx="0" type="generic" vid="00000083" pid="00000007" configPdos="true">
+        <!-- synchronizacja DC – 1 ms -->
+        <dcConf assignActivate="300" sync0Cycle="*1" sync0Shift="0"/>
+
+        <!-- SM2 (RxPDO) -->
+        <syncManager idx="2" dir="out">
+          <pdo idx="1701">
+            <pdoEntry idx="6040" subIdx="0" bitLen="16" halPin="cia-controlword" halType="u32"/>
+            <pdoEntry idx="607A" subIdx="0" bitLen="32" halPin="target-position" halType="s32"/>
+            <pdoEntry idx="60B8" subIdx="0" bitLen="16" halPin="touch-probe-func" halType="u32"/>
+            <pdoEntry idx="60FE" subIdx="1" bitLen="32" halPin="physical-outputs" halType="u32"/>
+          </pdo>
+        </syncManager>
+
+        <!-- SM3 (TxPDO) -->
+        <syncManager idx="3" dir="in">
+          <pdo idx="1B01">
+            <pdoEntry idx="603F" subIdx="0" bitLen="16" halPin="cia-error-code"    halType="u32"/>
+            <pdoEntry idx="6041" subIdx="0" bitLen="16" halPin="cia-statusword"    halType="u32"/>
+            <pdoEntry idx="6064" subIdx="0" bitLen="32" halPin="actual-position"   halType="s32"/>
+            <pdoEntry idx="6077" subIdx="0" bitLen="16" halPin="actual-torque"     halType="s32"/>
+            <pdoEntry idx="60F4" subIdx="0" bitLen="32" halPin="following-error"   halType="s32"/>
+            <pdoEntry idx="60B9" subIdx="0" bitLen="16" halPin="touch-probe-status" halType="u32"/>
+            <pdoEntry idx="60BA" subIdx="0" bitLen="32" halPin="touch-probe-pos1"  halType="s32"/>
+            <pdoEntry idx="60BC" subIdx="0" bitLen="32" halPin="touch-probe-pos2"  halType="s32"/>
+            <pdoEntry idx="60FD" subIdx="0" bitLen="32" halPin="digital-inputs"    halType="u32"/>
+          </pdo>
+        </syncManager>
+      </slave>
+    </master>
+</masters>
+

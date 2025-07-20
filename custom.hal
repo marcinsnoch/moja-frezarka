@@ -1,0 +1,8 @@
+# Include your custom HAL commands here
+# Ten plik nie zostanie nadpisany gdy uruchomisz ponownie Stepconf
+
+loadusr -W lcec_conf ethercat_conf.xml
+loadrt lcec
+
+addf lcec.read-all  servo-thread
+addf lcec.write-all servo-thread

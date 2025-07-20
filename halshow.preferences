@@ -1,0 +1,21 @@
+# Halshow settings
+# This file is generated automatically.
+wm geometry . 1110x549+208+306
+placeFrames 0.2777777777777778
+set ::ratio 0.2777777777777778
+set ::old_w_leftf 206
+set ::watchlist {
+    pin+parport.0.pin-01-out
+    pin+parport.0.pin-01-out-fake
+    pin+parport.0.pin-02-in
+    pin+parport.0.reset-time
+    param+parport.0.pin-01-out-invert
+    param+parport.0.pin-01-out-reset
+}
+set ::workmode showhal
+set ::watchInterval 100
+set ::col1_width 100
+set ::ffmts 
+set ::ifmts 
+set ::alwaysOnTop 0
+set ::autoSaveWatchlist 1

@@ -1,0 +1,11 @@
+<pyvcp>
+    <label>
+        <text>"Pozycja enkodera:"</text>
+    </label>
+    <s32>
+        <halpin>"pozycja"</halpin>
+        <font>("Helvetica",24)</font>
+        <format>"6d"</format>
+        <width>6</width>
+    </s32>
+</pyvcp>
